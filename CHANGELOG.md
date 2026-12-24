@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.2.0](https://github.com/ChrisPJohnstone/git-conc/compare/v2.1.1...v2.2.0) (2026-12-24)
+
+
+### Features
+
+* added nix flake ([#56](https://github.com/ChrisPJohnstone/git-conc/issues/56)) ([8112137](https://github.com/ChrisPJohnstone/git-conc/commit/8112137ff2ff42db81164208fca789c2ffbb804a))
+
 ## [2.1.1](https://github.com/ChrisPJohnstone/git-conc/compare/v2.1.0...v2.1.1) (2026-11-11)
 
 
