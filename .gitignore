@@ -31,5 +31,8 @@ go.work.sum
 # .idea/
 # .vscode/
 
+# Nix build output
+result
+
 # Binary
 git-conc
